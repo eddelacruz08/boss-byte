@@ -78,7 +78,7 @@ services:
       start_period: 10s
 
   redis:
-    image: redis:7-alpine
+    image: redis:8-alpine
     restart: unless-stopped
     # Bull keeps jobs in Redis, so persist them and never evict keys.
     command: ['redis-server', '--appendonly', 'yes', '--maxmemory-policy', 'noeviction']
