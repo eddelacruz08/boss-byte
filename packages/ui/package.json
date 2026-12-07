@@ -19,14 +19,14 @@
   },
   "dependencies": {
     "@headlessui/react": "^2.2.10",
-    "@tiptap/pm": "^3.35.0",
-    "@tiptap/react": "^3.35.0",
-    "@tiptap/starter-kit": "^3.35.0",
+    "@tiptap/pm": "^3.35.1",
+    "@tiptap/react": "^3.35.1",
+    "@tiptap/starter-kit": "^3.35.1",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.23",
     "framer-motion": "^14.14.0",
     "react-datepicker": "^9.1.0",
-    "tailwind-merge": "^3.7.1"
+    "tailwind-merge": "^3.7.3"
   },
   "peerDependencies": {
     "react": "^19.0.0",
